@@ -1,0 +1,15 @@
+pipeline {
+    agent any
+
+    environment {
+        APP_NAME = "MyJenkinsApp"
+    }
+
+    stages {
+        stage('Print App Name') {
+            steps {
+                echo "Application Name is ${APP_NAME}"
+            }
+        }
+    }
+}
